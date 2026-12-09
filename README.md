@@ -157,3 +157,8 @@ Official docs: [Prometheus](https://prometheus.io/docs/) · [Grafana](https://gr
 docker compose down          # stop everything, keep data
 docker compose down -v       # stop everything and delete all data
 ```
+
+# Prometheus Architechture
+<img width="1345" height="747" alt="image" src="https://github.com/user-attachments/assets/eb1154c0-6d5d-4e0e-a929-7c8ca0b53cf5" />
+
+
